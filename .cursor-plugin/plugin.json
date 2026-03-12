@@ -1,0 +1,16 @@
+{
+  "name": "konduktor",
+  "description": "Konduktor skills for drafting task YAMLs, Python SDK code, and CLI commands for ML batch jobs on Kubernetes",
+  "version": "1.0.1",
+  "license": "Apache-2.0",
+  "repository": "https://github.com/Trainy-ai/konduktor-skills",
+  "category": "developer-tools",
+  "tags": [
+    "kubernetes",
+    "ml",
+    "gpu",
+    "batch-jobs",
+    "distributed-training"
+  ],
+  "skills_dir": "./skills/"
+}
